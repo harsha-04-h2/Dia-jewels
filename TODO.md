@@ -27,3 +27,7 @@ Final source and original visual archives are verified at `/home/ubuntu/aigiri-d
 ## Brand update
 
 - [x] Rename the storefront to Dia Jewels across header/footer wordmarks, page titles, editorial labels, product/demo disclosures and delivery documentation. Retain existing browser-local cart and wishlist keys so saved preferences are not lost. `brand-verification.json` confirms the new name and non-overlapping wordmarks at 320, 360, 390, 768 and 1440px with zero runtime errors. Typecheck and production build pass after the rename.
+
+## GitHub image completeness
+
+- [x] Bundle all 51 verified generated product and campaign photographs under `public/visual-assets/`, use the local files in the storefront, retain provenance metadata, and include each original exactly once in both delivery archives.

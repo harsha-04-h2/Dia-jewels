@@ -6,7 +6,7 @@ from html.parser import HTMLParser
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / 'out'
-VISUALS = ROOT.parent / 'aigiri-delivery' / 'visual-assets'
+VISUALS = ROOT / 'public' / 'visual-assets'
 
 class Page(HTMLParser):
     def __init__(self, text):
@@ -30,7 +30,8 @@ for file in OUT.rglob('*.html'):
     pages[route] = Page(file.read_text())
 
 manifest = json.loads((VISUALS / 'manifest.json').read_text())
-verified_images = {item['source'] for item in manifest if 'error' not in item}
+verified_images = {'/visual-assets/' + item['file'] for item in manifest
+                   if 'error' not in item and (VISUALS / item['file']).is_file()}
 failures, link_count, image_count = [], 0, 0
 for route, page in pages.items():
     for href in page.links:
@@ -43,7 +44,7 @@ for route, page in pages.items():
         elif parsed.fragment and urllib.parse.unquote(parsed.fragment) not in pages[target].ids:
             failures.append(f'{route}: missing anchor {href}')
     for src in page.images:
-        if src.startswith('/manus-storage/'):
+        if src.startswith('/visual-assets/'):
             image_count += 1
             if src not in verified_images: failures.append(f'{route}: unverified photograph {src}')
 

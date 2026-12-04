@@ -4,7 +4,6 @@ Run inside Manus project environment; credentials are never written to the archi
 import concurrent.futures
 import json
 import os
-import re
 import pathlib
 import urllib.request
 from PIL import Image
@@ -12,11 +11,9 @@ from PIL import Image
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT.parent / 'aigiri-delivery' / 'visual-assets'
 OUT.mkdir(parents=True, exist_ok=True)
-source = (ROOT / 'lib/assets.ts').read_text()
-assets = {}
-for batch_id, names in re.findall(r"batch\('([^']+)', \[([^\]]+)\]\)", source):
-    for index, name in enumerate(re.findall(r"'([^']+)'", names), 1):
-        assets[name] = f'public/async-images/{batch_id}/image-{index}.webp'
+manifest = json.loads((ROOT / 'public' / 'visual-assets' / 'manifest.json').read_text())
+assets = {item['name']: item['source'].removeprefix('/manus-storage/')
+          for item in manifest if 'error' not in item}
 base = os.environ['MANUS_API_URL'].rstrip('/')
 key = os.environ['MANUS_API_KEY']
 

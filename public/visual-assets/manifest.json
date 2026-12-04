@@ -1,0 +1,410 @@
+[
+  {
+    "name": "hero",
+    "file": "hero.webp",
+    "source": "/manus-storage/public/async-images/cf5sOCmnJciMZCzA7XlP9F/image-1.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 164298
+  },
+  {
+    "name": "signature",
+    "file": "signature.webp",
+    "source": "/manus-storage/public/async-images/cf5sOCmnJciMZCzA7XlP9F/image-2.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 119970
+  },
+  {
+    "name": "artisan",
+    "file": "artisan.webp",
+    "source": "/manus-storage/public/async-images/cf5sOCmnJciMZCzA7XlP9F/image-3.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 253572
+  },
+  {
+    "name": "inspection",
+    "file": "inspection.webp",
+    "source": "/manus-storage/public/async-images/cf5sOCmnJciMZCzA7XlP9F/image-4.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 224894
+  },
+  {
+    "name": "boutique",
+    "file": "boutique.webp",
+    "source": "/manus-storage/public/async-images/cf5sOCmnJciMZCzA7XlP9F/image-5.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 266734
+  },
+  {
+    "name": "eternelle",
+    "file": "eternelle.webp",
+    "source": "/manus-storage/public/async-images/NdhcvYSmY4VX5f0BU6QOyc/image-1.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 147204
+  },
+  {
+    "name": "serena",
+    "file": "serena.webp",
+    "source": "/manus-storage/public/async-images/NdhcvYSmY4VX5f0BU6QOyc/image-2.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 208028
+  },
+  {
+    "name": "aurora",
+    "file": "aurora.webp",
+    "source": "/manus-storage/public/async-images/NdhcvYSmY4VX5f0BU6QOyc/image-3.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 182562
+  },
+  {
+    "name": "celeste",
+    "file": "celeste.webp",
+    "source": "/manus-storage/public/async-images/NdhcvYSmY4VX5f0BU6QOyc/image-4.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 177568
+  },
+  {
+    "name": "lumiere",
+    "file": "lumiere.webp",
+    "source": "/manus-storage/public/async-images/NdhcvYSmY4VX5f0BU6QOyc/image-5.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 195524
+  },
+  {
+    "name": "ivy",
+    "file": "ivy.webp",
+    "source": "/manus-storage/public/async-images/WkmmJGGFQiLdhVU84E1oul/image-1.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 164912
+  },
+  {
+    "name": "aria",
+    "file": "aria.webp",
+    "source": "/manus-storage/public/async-images/WkmmJGGFQiLdhVU84E1oul/image-2.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 225072
+  },
+  {
+    "name": "solene",
+    "file": "solene.webp",
+    "source": "/manus-storage/public/async-images/WkmmJGGFQiLdhVU84E1oul/image-3.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 218102
+  },
+  {
+    "name": "riviere",
+    "file": "riviere.webp",
+    "source": "/manus-storage/public/async-images/WkmmJGGFQiLdhVU84E1oul/image-4.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 368038
+  },
+  {
+    "name": "muse",
+    "file": "muse.webp",
+    "source": "/manus-storage/public/async-images/WkmmJGGFQiLdhVU84E1oul/image-5.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 227840
+  },
+  {
+    "name": "anais",
+    "file": "anais.webp",
+    "source": "/manus-storage/public/async-images/9fyWrF0ovD4HxLNfTjvQdf/image-1.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 208124
+  },
+  {
+    "name": "aurelie",
+    "file": "aurelie.webp",
+    "source": "/manus-storage/public/async-images/9fyWrF0ovD4HxLNfTjvQdf/image-2.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 367398
+  },
+  {
+    "name": "elara",
+    "file": "elara.webp",
+    "source": "/manus-storage/public/async-images/9fyWrF0ovD4HxLNfTjvQdf/image-3.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 176042
+  },
+  {
+    "name": "noa",
+    "file": "noa.webp",
+    "source": "/manus-storage/public/async-images/9fyWrF0ovD4HxLNfTjvQdf/image-4.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 227616
+  },
+  {
+    "name": "fleur",
+    "file": "fleur.webp",
+    "source": "/manus-storage/public/async-images/9fyWrF0ovD4HxLNfTjvQdf/image-5.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 204114
+  },
+  {
+    "name": "everyday",
+    "file": "everyday.webp",
+    "source": "/manus-storage/public/async-images/4ahjzFUVtx85cGjzHNiCnG/image-1.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 251932
+  },
+  {
+    "name": "wedding",
+    "file": "wedding.webp",
+    "source": "/manus-storage/public/async-images/4ahjzFUVtx85cGjzHNiCnG/image-2.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 176744
+  },
+  {
+    "name": "anniversary",
+    "file": "anniversary.webp",
+    "source": "/manus-storage/public/async-images/4ahjzFUVtx85cGjzHNiCnG/image-3.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 289664
+  },
+  {
+    "name": "statement",
+    "file": "statement.webp",
+    "source": "/manus-storage/public/async-images/4ahjzFUVtx85cGjzHNiCnG/image-4.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 387900
+  },
+  {
+    "name": "celebrations",
+    "file": "celebrations.webp",
+    "source": "/manus-storage/public/async-images/4ahjzFUVtx85cGjzHNiCnG/image-5.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 316476
+  },
+  {
+    "name": "ivyAlt",
+    "file": "ivyAlt.webp",
+    "source": "/manus-storage/public/async-images/5vpGtOiMUB9ifSedvprtyM/image-1.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 380142
+  },
+  {
+    "name": "ariaAlt",
+    "file": "ariaAlt.webp",
+    "source": "/manus-storage/public/async-images/5vpGtOiMUB9ifSedvprtyM/image-2.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 378736
+  },
+  {
+    "name": "soleneAlt",
+    "file": "soleneAlt.webp",
+    "source": "/manus-storage/public/async-images/5vpGtOiMUB9ifSedvprtyM/image-3.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 408026
+  },
+  {
+    "name": "riviereAlt",
+    "file": "riviereAlt.webp",
+    "source": "/manus-storage/public/async-images/5vpGtOiMUB9ifSedvprtyM/image-4.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 461536
+  },
+  {
+    "name": "museAlt",
+    "file": "museAlt.webp",
+    "source": "/manus-storage/public/async-images/5vpGtOiMUB9ifSedvprtyM/image-5.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 682624
+  },
+  {
+    "name": "anaisAlt",
+    "file": "anaisAlt.webp",
+    "source": "/manus-storage/public/async-images/FaQGGD9NxYkk4dLUpol9kz/image-1.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 477374
+  },
+  {
+    "name": "eternelleAlt",
+    "file": "eternelleAlt.webp",
+    "source": "/manus-storage/public/async-images/GCZWwpSVCQE6GsziGe9iw3/image-1.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 146774
+  },
+  {
+    "name": "serenaAlt",
+    "file": "serenaAlt.webp",
+    "source": "/manus-storage/public/async-images/GCZWwpSVCQE6GsziGe9iw3/image-2.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 369206
+  },
+  {
+    "name": "auroraAlt",
+    "file": "auroraAlt.webp",
+    "source": "/manus-storage/public/async-images/GCZWwpSVCQE6GsziGe9iw3/image-3.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 304846
+  },
+  {
+    "name": "celesteAlt",
+    "file": "celesteAlt.webp",
+    "source": "/manus-storage/public/async-images/GCZWwpSVCQE6GsziGe9iw3/image-4.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 277442
+  },
+  {
+    "name": "lumiereAlt",
+    "file": "lumiereAlt.webp",
+    "source": "/manus-storage/public/async-images/GCZWwpSVCQE6GsziGe9iw3/image-5.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 215766
+  },
+  {
+    "name": "ringsCategory",
+    "file": "ringsCategory.webp",
+    "source": "/manus-storage/public/async-images/zjf6CKrpH7Ipl5pjPBMb2z/image-1.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 238282
+  },
+  {
+    "name": "earringsCategory",
+    "file": "earringsCategory.webp",
+    "source": "/manus-storage/public/async-images/zjf6CKrpH7Ipl5pjPBMb2z/image-2.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 346654
+  },
+  {
+    "name": "necklacesCategory",
+    "file": "necklacesCategory.webp",
+    "source": "/manus-storage/public/async-images/zjf6CKrpH7Ipl5pjPBMb2z/image-3.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 347746
+  },
+  {
+    "name": "ivyAlt2",
+    "file": "ivyAlt2.webp",
+    "source": "/manus-storage/public/async-images/zjf6CKrpH7Ipl5pjPBMb2z/image-4.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 338228
+  },
+  {
+    "name": "ariaAlt2",
+    "file": "ariaAlt2.webp",
+    "source": "/manus-storage/public/async-images/zjf6CKrpH7Ipl5pjPBMb2z/image-5.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 270782
+  },
+  {
+    "name": "braceletsCategory",
+    "file": "braceletsCategory.webp",
+    "source": "/manus-storage/public/async-images/4Ke4cqvrdKosmsykPIwrfN/image-1.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 406646
+  },
+  {
+    "name": "pendantsCategory",
+    "file": "pendantsCategory.webp",
+    "source": "/manus-storage/public/async-images/4Ke4cqvrdKosmsykPIwrfN/image-2.webp",
+    "width": 1536,
+    "height": 1920,
+    "bytes": 408800
+  },
+  {
+    "name": "aurelieAlt",
+    "file": "aurelieAlt.webp",
+    "source": "/manus-storage/public/async-images/4Ke4cqvrdKosmsykPIwrfN/image-3.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 375744
+  },
+  {
+    "name": "elaraAlt",
+    "file": "elaraAlt.webp",
+    "source": "/manus-storage/public/async-images/4Ke4cqvrdKosmsykPIwrfN/image-4.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 314156
+  },
+  {
+    "name": "noaAlt",
+    "file": "noaAlt.webp",
+    "source": "/manus-storage/public/async-images/4Ke4cqvrdKosmsykPIwrfN/image-5.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 466382
+  },
+  {
+    "name": "fleurAlt",
+    "file": "fleurAlt.webp",
+    "source": "/manus-storage/public/async-images/ebgWMElebQBISgiq9doO9P/image-1.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 348762
+  },
+  {
+    "name": "amara",
+    "file": "amara.webp",
+    "source": "/manus-storage/public/async-images/ebgWMElebQBISgiq9doO9P/image-2.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 270246
+  },
+  {
+    "name": "amaraAlt",
+    "file": "amaraAlt.webp",
+    "source": "/manus-storage/public/async-images/ebgWMElebQBISgiq9doO9P/image-3.webp",
+    "width": 1920,
+    "height": 1920,
+    "bytes": 345362
+  },
+  {
+    "name": "signatureSide",
+    "file": "signatureSide.webp",
+    "source": "/manus-storage/public/async-images/ebgWMElebQBISgiq9doO9P/image-4.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 102808
+  },
+  {
+    "name": "signatureMacro",
+    "file": "signatureMacro.webp",
+    "source": "/manus-storage/public/async-images/ebgWMElebQBISgiq9doO9P/image-5.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 132392
+  }
+]

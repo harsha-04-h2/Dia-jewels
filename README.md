@@ -13,9 +13,9 @@ corepack pnpm install --frozen-lockfile
 corepack pnpm dev
 ```
 
-Open `http://localhost:3000`. Dependency installation and the first font build require an internet connection. The source delivery contains all 51 original photographs under `public/visual-assets/`; its `lib/assets.ts` uses local URLs, so product/campaign photography needs no Manus account or storage credentials.
+Open `http://localhost:3000`. Dependency installation and the first font build require an internet connection. All 51 original photographs are in `public/visual-assets/`; the live Preview, GitHub repository, and source archive all use these local paths. No Manus image-storage credentials are needed.
 
-The active managed Preview/checkpoint uses authoritative image URLs at `/manus-storage/public/async-images/...`. The packaging script changes only that registry in the ZIP and bundles the identical verified originals; the asset manifest retains their provenance. All other application source is the same.
+The image manifest retains the original generated-asset paths for provenance. Generated images are copied directly into the repository so the GitHub checkout and Preview render the same photography.
 
 ## Production build
 

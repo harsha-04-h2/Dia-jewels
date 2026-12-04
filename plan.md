@@ -16,7 +16,7 @@ Collection routes offer category, price, metal, occasion, shape filters and sort
 - app/: App Router pages, metadata, layouts and CSS.
 - components/: navigation, storefront sections, product cards/details, shop state/panels and local forms.
 - lib/: typed product data, asset map, money/filter utilities.
-- public/: route manifest and favicon.
+- public/: route manifest, favicon, and 51 campaign/product photographs in WebP format.
 - scripts/: targeted interaction checks.
 
-Use generated Managed Storage asset paths unchanged. Configure a static Next export build and runtime. Build and typecheck, inspect desktop/tablet/mobile as explicitly requested, test shopping/forms and obtain a read-only validation agent. Save complete source and assets in archives and push an accepted main checkpoint. Deliver Preview and, when requested deployment succeeds, its permanent URL.
+Use the bundled `public/visual-assets/` files from both the Preview and GitHub repository. Configure a static Next export build and runtime. Build and typecheck, inspect desktop/tablet/mobile as explicitly requested, test shopping/forms and obtain a read-only validation agent. Save complete source and assets in archives and push an accepted main checkpoint. Deliver Preview and, when requested deployment succeeds, its permanent URL.
