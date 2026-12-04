@@ -1,0 +1,9 @@
+{
+  "sourceArchiveBuiltIndependently": true,
+  "frozenDependencyInstall": "passed",
+  "productionBuild": "passed",
+  "typecheck": "passed",
+  "bundledVerifiedPhotographs": 51,
+  "managedImageURLsInExportedHomepage": false,
+  "requiresManusStorageCredentials": false
+}

@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"The Art of Forever"},{"path":"/collections/:category","title":"Jewellery Collections"},{"path":"/products/:slug","title":"Product Details"}]}

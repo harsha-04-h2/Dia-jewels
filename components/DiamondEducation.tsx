@@ -1,0 +1,15 @@
+'use client';
+import {useState} from 'react';
+import {ArrowUpRight,Diamond,ChevronRight} from 'lucide-react';
+import {Reveal} from './Motion';
+import {assets} from '@/lib/assets';
+const topics=[
+  {title:'Real diamond. A different beginning.',label:'The origin',body:'Lab-grown diamonds form in controlled conditions rather than underground. They are crystalline carbon, with the same fundamental physical and chemical properties as natural diamonds. Their origin should always be disclosed.'},
+  {title:'The character of the cut.',label:'Cut & clarity',body:'Cut describes how a diamond is proportioned and finished, shaping the way it returns light. Clarity describes internal and surface characteristics. Shape—round, oval, pear or emerald—is the silhouette, not a quality grade.'},
+  {title:'Know your diamond.',label:'Grading reports',body:'For a real purchase, request an independent grading report that identifies laboratory-grown origin and the stone’s measurements and grades. Verify the report with its issuing laboratory. This demo supplies no certifications.'},
+  {title:'Ask a little more.',label:'Responsible choices',body:'Lab-grown origin alone does not establish environmental impact or ethical guarantees. Ask about the producer, energy sources, manufacturing practices and metal sourcing. Compare documented information, not blanket claims.'}
+];
+export default function DiamondEducation(){
+  const [topic,setTopic]=useState(0);
+  return <section className="diamond-education section" id="diamonds"><div className="education-visual"><img src={assets.signatureMacro} alt="Photographic study of a round diamond and its gold setting" loading="lazy" width={900} height={900}/><div className="education-visual-caption"><Diamond size={22} strokeWidth={1}/><span>LAB-GROWN DIAMONDS<br/>A DIFFERENT BEGINNING.</span></div></div><Reveal className="education-copy"><p className="eyebrow">NATURE’S BRILLIANCE. HUMAN INGENUITY.</p><h2>Extraordinary by<br/><em>every measure.</em></h2><p className="body-copy">A diamond is a diamond. Understanding its story makes choosing yours more meaningful.</p><div className="education-tabs" role="tablist" aria-label="Learn about diamonds">{topics.map((t,i)=><button key={t.label} id={`diamond-tab-${i}`} role="tab" aria-selected={topic===i} aria-controls="diamond-panel" tabIndex={topic===i?0:-1} onClick={()=>setTopic(i)} onKeyDown={e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const next=(topic+(e.key==='ArrowRight'?1:topics.length-1))%topics.length;setTopic(next);document.getElementById(`diamond-tab-${next}`)?.focus();}}}>{String(i+1).padStart(2,'0')}<span>{t.label}</span><ChevronRight size={14}/></button>)}</div><div id="diamond-panel" className="education-panel" role="tabpanel" aria-labelledby={`diamond-tab-${topic}`}><h3>{topics[topic].title}</h3><p>{topics[topic].body}</p></div><button className="text-link" onClick={()=>document.getElementById('bespoke')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}>Find your diamond with us<ArrowUpRight size={16}/></button></Reveal></section>;
+}

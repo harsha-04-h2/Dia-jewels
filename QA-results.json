@@ -1,0 +1,50 @@
+{
+  "base": "https://8328-i5300g7jox0pozhdzlt2b-1bffe2b6.us5.manus.computer",
+  "results": [
+    {
+      "name": "Hydration and search dialog",
+      "passed": true
+    },
+    {
+      "name": "Instant pear product search",
+      "passed": true
+    },
+    {
+      "name": "Wishlist persistence",
+      "passed": true
+    },
+    {
+      "name": "Bag add, quantity, persistence",
+      "passed": true
+    },
+    {
+      "name": "Local simulated checkout and cart clear",
+      "passed": true
+    },
+    {
+      "name": "Catalogue category/price/shape filters and sorting",
+      "passed": true
+    },
+    {
+      "name": "Product dynamic metal/size, bag remove, gallery and zoom",
+      "passed": true
+    },
+    {
+      "name": "Bespoke local form and reset",
+      "passed": true
+    },
+    {
+      "name": "Appointment future date and time confirmation",
+      "passed": true
+    },
+    {
+      "name": "Mobile navigation/account and reduced-motion chapter access",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime or hydration errors",
+      "passed": true
+    }
+  ],
+  "runtimeErrors": []
+}

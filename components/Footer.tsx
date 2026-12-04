@@ -1,0 +1,19 @@
+'use client';
+import {useState} from 'react';
+import Link from 'next/link';
+import {ArrowUpRight,ArrowRight,Diamond} from 'lucide-react';
+import {categories} from '@/lib/products';
+import {useShop} from './ShopProvider';
+import Dialog from './Dialog';
+const help:Record<string,string>={
+  'Delivery & returns':'This is a design demonstration, not a real shop. Illustrative delivery estimates and prices are sample content. No real orders, shipments, returns or payments are processed. Confirm actual retailer policies before a real purchase.',
+  'Jewellery care':'Use mild soap, warm water and a soft brush; dry with a lint-free cloth. Store fine pieces separately. Avoid harsh chemicals and have a professional inspect settings regularly.',
+  'Privacy':'Shopping bag and wishlist preferences are saved in your browser local storage. Consultation, appointment, account and checkout forms are simulated locally and do not send personal information to an external service. Use sample details. Reference images are temporary local previews. Platform-level website analytics may be enabled separately.',
+  'About this demo':'AIGIRI is the provisional identity for this concept storefront. Product names, prices, specifications, business details and boutique photography are demonstration content, not verified AIGIRI brand claims. All jewellery images are AI-generated concept imagery. No affiliation, certification, availability, sustainability or environmental guarantee is asserted.'
+};
+export default function Footer(){
+  const {setPanel}=useShop();
+  const [subscribed,setSubscribed]=useState(false);
+  const [info,setInfo]=useState<string|null>(null);
+  return <footer className="site-footer"><div className="footer-top"><div className="footer-brand"><Link className="wordmark footer-wordmark" href="/"><span>AIGIRI</span><small>FINE JEWELS</small></Link><p>Exceptional diamonds.<br/>Forever, in the everyday.</p><Diamond size={23} strokeWidth={1}/></div><div className="footer-links"><p className="eyebrow">EXPLORE</p>{categories.map(c=><Link key={c} href={`/collections/${c.toLowerCase()}/`}>{c}</Link>)}<Link href="/collections/all/">All jewellery</Link></div><div className="footer-links"><p className="eyebrow">THE AIGIRI WORLD</p><Link href="/#craftsmanship">Our story</Link><Link href="/#diamonds">Lab-grown diamonds</Link><Link href="/#bespoke">Bespoke jewellery</Link><button onClick={()=>setPanel('appointment')}>Private appointments</button><button onClick={()=>setInfo('Jewellery care')}>Jewellery care</button><button onClick={()=>setInfo('Delivery & returns')}>Delivery & returns</button></div><div className="footer-newsletter"><p className="eyebrow">LET THE STORY CONTINUE</p><h3>A little inspiration,<br/><em>now and forever.</em></h3>{subscribed?<p className="newsletter-success">You’re on the imagined list.<br/>Demo only—no email has been sent or saved.</p>:<form onSubmit={e=>{e.preventDefault();setSubscribed(true);e.currentTarget.reset();}}><input type="email" required aria-label="Newsletter email" placeholder="Your email address"/><button type="submit" aria-label="Subscribe to demo newsletter"><ArrowRight size={19}/></button></form>}<p className="newsletter-note">A demo newsletter. Use a sample email.</p></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} AIGIRI CONCEPT STOREFRONT</span><div><button onClick={()=>setInfo('Privacy')}>Privacy</button><button onClick={()=>setInfo('About this demo')}>About this demo<ArrowUpRight size={12}/></button></div><span>IMAGINED WITH INTENTION.</span></div><p className="footer-demo">Demonstration only. Sample prices, specifications and business information. No real payments or external form submissions.</p><Dialog open={!!info} onClose={()=>setInfo(null)} title={info||''}><p className="body-copy">{info&&help[info]}</p></Dialog></footer>;
+}

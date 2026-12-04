@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "/collections/all/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "/products/eternelle-round-solitaire-ring/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "route": "/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "route": "/collections/all/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "route": "/products/eternelle-round-solitaire-ring/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "/collections/all/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "/products/eternelle-round-solitaire-ring/",
+      "fits": true,
+      "brokenPhotos": [],
+      "imageAltLabels": true,
+      "mainLandmark": true,
+      "heroVisible": true
+    }
+  ],
+  "runtimeErrors": []
+}
