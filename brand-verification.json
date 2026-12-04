@@ -1,0 +1,42 @@
+{
+  "brand": "Dia Jewels",
+  "checks": [
+    {
+      "width": 320,
+      "brand": "DIA JEWELSFINE JEWELS",
+      "title": "Dia Jewels \u2014 The Art of Forever",
+      "fits": true,
+      "headerClear": true
+    },
+    {
+      "width": 360,
+      "brand": "DIA JEWELSFINE JEWELS",
+      "title": "Dia Jewels \u2014 The Art of Forever",
+      "fits": true,
+      "headerClear": true
+    },
+    {
+      "width": 390,
+      "brand": "DIA JEWELSFINE JEWELS",
+      "title": "Dia Jewels \u2014 The Art of Forever",
+      "fits": true,
+      "headerClear": true
+    },
+    {
+      "width": 768,
+      "brand": "DIA JEWELSFINE JEWELS",
+      "title": "Dia Jewels \u2014 The Art of Forever",
+      "fits": true,
+      "headerClear": true
+    },
+    {
+      "width": 1440,
+      "brand": "DIA JEWELSFINE JEWELS",
+      "title": "Dia Jewels \u2014 The Art of Forever",
+      "fits": true,
+      "headerClear": true
+    }
+  ],
+  "runtimeErrors": [],
+  "existingStorageKeysPreserved": true
+}

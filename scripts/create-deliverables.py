@@ -32,7 +32,7 @@ def verified_assets():
 
 
 def make_source_archive(records):
-    target = OUTPUT / 'aigiri-source.zip'
+    target = OUTPUT / 'dia-jewels-source.zip'
     excluded = {'.git', 'node_modules', '.next', 'out', '.turbo', 'coverage', '__pycache__'}
     local_registry = 'export const assets: Record<string, string> = {\n' + ''.join(
         f"  {json.dumps(item['name'])}: {json.dumps('/visual-assets/' + item['file'])},\n"
@@ -44,20 +44,20 @@ def make_source_archive(records):
                 continue
             if path.name.startswith('.env') or path.name.endswith('.tsbuildinfo'):
                 continue
-            name = 'aigiri/' + relative.as_posix()
+            name = 'dia-jewels/' + relative.as_posix()
             if relative.as_posix() == 'lib/assets.ts':
                 archive.writestr(name, local_registry)
             else:
                 archive.write(path, name)
         for item in records:
-            archive.write(VISUALS / item['file'], 'aigiri/public/visual-assets/' + item['file'])
+            archive.write(VISUALS / item['file'], 'dia-jewels/public/visual-assets/' + item['file'])
         for special in ['README.md', 'manifest.json']:
-            archive.write(VISUALS / special, 'aigiri/public/visual-assets/' + special)
+            archive.write(VISUALS / special, 'dia-jewels/public/visual-assets/' + special)
     return target
 
 
 def make_assets_archive(records):
-    target = OUTPUT / 'aigiri-visual-assets.zip'
+    target = OUTPUT / 'dia-jewels-visual-assets.zip'
     with zipfile.ZipFile(target, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=5) as archive:
         for item in records:
             archive.write(VISUALS / item['file'], 'visual-assets/' + item['file'])

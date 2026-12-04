@@ -266,7 +266,7 @@ input[type=checkbox] { accent-color:var(--espresso); margin:2px 0 0; flex-shrink
 .site-footer { background:var(--espresso); color:#e5dacb; padding:72px 5.3% 20px; }
 .footer-top { display:grid; grid-template-columns:1.1fr .65fr 1fr 1.3fr; gap:7%; padding-bottom:55px; }
 .footer-wordmark { align-items:flex-start; width:max-content; }
-.footer-wordmark>span { font-size:47px; padding:0; letter-spacing:.16em; color:var(--ivory); }
+.footer-wordmark>span { font-size:34px; padding:0; letter-spacing:.12em; color:var(--ivory); white-space:nowrap; }
 .footer-wordmark small { padding:0; align-self:center; color:#c6b299; }
 .footer-brand p { margin:26px 0 22px; font-size:10px; color:#c2b29e; line-height:1.9; }
 .footer-brand>svg { color:#c2a574; }
@@ -533,7 +533,7 @@ input[type=checkbox] { accent-color:var(--espresso); margin:2px 0 0; flex-shrink
 @media(max-width:560px) {
   .header-main { height:68px; padding:0 16px; }
   .header-main .wordmark { left:45%; }
-  .header-main .wordmark>span { font-size:29px; }
+  .header-main .wordmark>span { font-size:clamp(20px,5.8vw,27px); letter-spacing:.1em; padding-left:.1em; white-space:nowrap; }
   .header-main .wordmark small { font-size:5px; margin-top:5px; }
   .header-icons { gap:2px; }
   .header-icons .icon-button { min-width:27px; }

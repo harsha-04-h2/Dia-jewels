@@ -1,12 +1,12 @@
-# AIGIRI — The Art of Forever
+# Dia Jewels — The Art of Forever
 
 Responsive luxury lab-grown diamond jewellery concept storefront. Built with Next.js App Router, TypeScript, Tailwind CSS, Framer Motion, GSAP, Lenis, and Lucide icons.
 
-All 16 sample product names, INR prices, variants, specifications, delivery details and business statements are demonstration content. Campaign and product imagery is AI-generated concept photography, not verified images of AIGIRI inventory, people, makers or stores. No real payments, appointments, consultations or email signups are processed. Bag/wishlist preferences are stored in browser local storage; form details remain in browser memory only.
+All 16 sample product names, INR prices, variants, specifications, delivery details and business statements are demonstration content. Campaign and product imagery is AI-generated concept photography, not verified images of Dia Jewels inventory, people, makers or stores. No real payments, appointments, consultations or email signups are processed. Bag/wishlist preferences are stored in browser local storage; form details remain in browser memory only.
 
 ## Run the delivered source
 
-Extract `aigiri-source.zip`. Install Node.js 22 or compatible LTS and pnpm 11.25.0, then run inside the extracted `aigiri/` folder:
+Extract `dia-jewels-source.zip`. Install Node.js 22 or compatible LTS and pnpm 11.25.0, then run inside the extracted `dia-jewels/` folder:
 
 ```sh
 corepack pnpm install --frozen-lockfile
@@ -37,4 +37,4 @@ The signature story uses three photographic angles with GSAP-driven approach, cr
 
 `QA-results.json` records the interaction suite, including search, persistence, cart quantities/removal, simulated checkout, filters, dynamic variants, gallery/zoom, both consultation forms, mobile account access, reduced-motion chapter visibility and runtime errors. `site-verification.json` checks built internal routes/anchors and photo references. `layout-verification.json` records desktop/tablet/mobile layout and normal-motion runtime checks.
 
-The separate `aigiri-visual-assets.zip` contains all 51 final WebP photographs with a manifest. No failed-generation placeholders or watermarks are included. The source archive excludes credentials, dependency directories and build caches.
+The separate `dia-jewels-visual-assets.zip` contains all 51 final WebP photographs with a manifest. No failed-generation placeholders or watermarks are included. The source archive excludes credentials, dependency directories and build caches.

@@ -54,5 +54,5 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
     records = list(pool.map(export, assets.items()))
 (OUT / 'manifest.json').write_text(json.dumps(records, indent=2) + '\n')
 (OUT / 'failed-assets.json').write_text(json.dumps([item for item in records if 'error' in item], indent=2) + '\n')
-(OUT / 'README.md').write_text('# AIGIRI concept visual assets\n\nOriginal AI-generated photographs created for the AIGIRI concept storefront. These are not verified photographs of AIGIRI products, people, artisans or stores. Product styling and specifications are illustrative. All images are provided individually in WebP format; the manifest links every original to its authoritative managed project asset.\n')
+(OUT / 'README.md').write_text('# Dia Jewels concept visual assets\n\nOriginal AI-generated photographs created for the Dia Jewels concept storefront. These are not verified photographs of Dia Jewels products, people, artisans or stores. Product styling and specifications are illustrative. All images are provided individually in WebP format; the manifest links every original to its authoritative managed project asset.\n')
 print(f'Exported {len(records)} concept photographs to {OUT}', flush=True)

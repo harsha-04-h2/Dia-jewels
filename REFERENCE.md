@@ -6,4 +6,4 @@ https://aigirijewels.com/collections — collection index and cart/wishlist arch
 
 https://aigirijewels.com/pages/about-us — narrative emphasizes everyday diamonds, personal expression and craftsmanship. The site's founding dates and other business assertions differ across extracted pages, so the demo does not reuse founding dates, counts, locations, guarantee/certification claims or contact details.
 
-The delivered site is a provisional AIGIRI design demonstration. Generated photographs are concept imagery, not photographs of verified AIGIRI products or stores. Product names, specifications, variant prices, delivery, consultation and appointment confirmations are demonstrative only.
+The delivered site is a provisional Dia Jewels design demonstration. Generated photographs are concept imagery, not photographs of verified Dia Jewels products or stores. Product names, specifications, variant prices, delivery, consultation and appointment confirmations are demonstrative only.
